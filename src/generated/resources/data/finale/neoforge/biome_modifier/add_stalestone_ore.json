@@ -1,6 +1,6 @@
 {
   "type": "neoforge:add_features",
   "biomes": "#minecraft:is_end",
-  "features": "finale:luminite_ore_placed",
+  "features": "finale:stalestone_percussionite_ore_placed",
   "step": "underground_ores"
 }

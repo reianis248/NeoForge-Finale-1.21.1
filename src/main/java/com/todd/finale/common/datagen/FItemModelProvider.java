@@ -1,5 +1,6 @@
 package com.todd.finale.common.datagen;
 
+import com.todd.finale.common.item.FOreItems;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.client.model.generators.ItemModelProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
@@ -13,7 +14,7 @@ public class FItemModelProvider extends ItemModelProvider {
 
     @Override
     protected void registerModels() {
-        basicItem(FItems.RAW_PERCUSSIONITE.get());
+        basicItem(FOreItems.RAW_PERCUSSIONITE.get());
         basicItem(FItems.PERCUSSIONITE_INGOT.get());
         basicItem(FItems.ENDERSILT_BRICK.get());
     }

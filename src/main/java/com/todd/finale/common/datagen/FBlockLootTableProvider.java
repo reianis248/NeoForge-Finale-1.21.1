@@ -1,5 +1,6 @@
 package com.todd.finale.common.datagen;
 
+import com.todd.finale.common.item.FOreItems;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.loot.BlockLootSubProvider;
@@ -18,14 +19,13 @@ import com.todd.finale.common.block.FNaturalBlocks;
 import com.todd.finale.common.block.FOreBlocks;
 import com.todd.finale.common.block.custom.FLichenBlocks;
 import com.todd.finale.common.block.custom.PercussioniteBars;
-import com.todd.finale.common.item.FItems;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
 
 public class FBlockLootTableProvider extends BlockLootSubProvider {
-    protected FBlockLootTableProvider(HolderLookup.Provider registries) {
+    public FBlockLootTableProvider(HolderLookup.Provider registries) {
         super(Set.of(), FeatureFlags.REGISTRY.allFlags(), registries);
     }
 
@@ -41,11 +41,11 @@ public class FBlockLootTableProvider extends BlockLootSubProvider {
 //                block -> createMultipleOreDrops(CaveMineralBlocks.TIDE_CRYSTAL_ORE.get(), CaveMineralItems.TIDE_CRYSTAL.get(), 1, 3));
 
         add(FOreBlocks.END_STONE_PERCUSSIONITE_ORE.get(),
-                block -> createMultipleOreDrops(FOreBlocks.END_STONE_PERCUSSIONITE_ORE.get(), FItems.RAW_PERCUSSIONITE.get(), 1, 4));
+                block -> createMultipleOreDrops(FOreBlocks.END_STONE_PERCUSSIONITE_ORE.get(), FOreItems.RAW_PERCUSSIONITE.get(), 1, 4));
         add(FOreBlocks.DISMALENE_PERCUSSIONITE_ORE.get(),
-                block -> createMultipleOreDrops(FOreBlocks.DISMALENE_PERCUSSIONITE_ORE.get(), FItems.RAW_PERCUSSIONITE.get(), 1, 3));
+                block -> createMultipleOreDrops(FOreBlocks.DISMALENE_PERCUSSIONITE_ORE.get(), FOreItems.RAW_PERCUSSIONITE.get(), 1, 3));
         add(FOreBlocks.STALESTONE_PERCUSSIONITE_ORE.get(),
-                block -> createMultipleOreDrops(FOreBlocks.STALESTONE_PERCUSSIONITE_ORE.get(), FItems.RAW_PERCUSSIONITE.get(),  1, 2));
+                block -> createMultipleOreDrops(FOreBlocks.STALESTONE_PERCUSSIONITE_ORE.get(), FOreItems.RAW_PERCUSSIONITE.get(),  1, 2));
 
 
         dropSelf(FNaturalBlocks.CHORAL_END_STONE.get());

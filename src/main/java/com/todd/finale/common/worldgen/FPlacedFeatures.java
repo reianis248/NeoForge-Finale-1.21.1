@@ -15,9 +15,9 @@ import com.todd.finale.Finale;
 import java.util.List;
 
 public class FPlacedFeatures {
-    public static final ResourceKey<PlacedFeature> END_STONE_PERCUSSIONITE_ORE_PLACED_KEY = registerKey("tide_crystal_ore_placed");
-    public static final ResourceKey<PlacedFeature> DISMALENE_PERCUSSIONITE_ORE_PLACED_KEY = registerKey("ruby_ore_placed");
-    public static final ResourceKey<PlacedFeature> STALESTONE_PERCUSSIONITE_ORE_PLACED_KEY = registerKey("luminite_ore_placed");
+    public static final ResourceKey<PlacedFeature> END_STONE_PERCUSSIONITE_ORE_PLACED_KEY = registerKey("end_stone_percussionite_ore_placed");
+    public static final ResourceKey<PlacedFeature> DISMALENE_PERCUSSIONITE_ORE_PLACED_KEY = registerKey("dismalene_percussionite_ore_placed");
+    public static final ResourceKey<PlacedFeature> STALESTONE_PERCUSSIONITE_ORE_PLACED_KEY = registerKey("stalestone_percussionite_ore_placed");
 
     public static void bootstrap(BootstrapContext<PlacedFeature> context) {
         var configuredFeatures = context.lookup(Registries.CONFIGURED_FEATURE);

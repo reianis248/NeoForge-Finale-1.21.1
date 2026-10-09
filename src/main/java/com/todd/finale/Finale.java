@@ -1,5 +1,6 @@
 package com.todd.finale;
 
+import com.todd.finale.common.item.FOreItems;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
@@ -43,6 +44,7 @@ public class Finale {
         NeoForge.EVENT_BUS.register(this);
 
         FItems.register(modEventBus);
+        FOreItems.register(modEventBus);
         FNaturalBlocks.register(modEventBus);
         FBuildingBlocks.register(modEventBus);
         PercussioniteBars.register(modEventBus);
@@ -64,7 +66,7 @@ public class Finale {
      */
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
-            event.accept(FItems.RAW_PERCUSSIONITE);
+            event.accept(FOreItems.RAW_PERCUSSIONITE);
             event.accept(FItems.PERCUSSIONITE_INGOT);
             event.accept(FItems.ENDERSILT_BRICK);
         }
